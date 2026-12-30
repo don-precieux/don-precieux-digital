@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <title>Don-Précieux Digital — sites web et publicité</title>
-<meta name="description" content="Je crée votre site web et je fais votre publicité en ligne. Pensé pour les commerces d'Afrique francophone.">
+<meta name="description" content="Je crée votre site web pour 50 000 FCFA (moitié avant, moitié à la livraison) et je fais votre publicité en ligne. Pensé pour les commerces d'Afrique francophone.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Archivo:wght@500;600;700&display=swap" rel="stylesheet">
@@ -458,6 +458,12 @@ footer .bg-word{-webkit-text-stroke:1.5px rgba(255,255,255,.07);top:auto;bottom:
 footer .name{color:#fff;font-weight:800;font-size:18px;margin-bottom:6px}
 footer p{font-size:14.5px}
 
+/* cartes qui bougent et s'agrandissent au passage du curseur */
+.service,.step,.link-card,.chip{transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s ease,border-color .25s ease}
+@media (hover:hover) and (pointer:fine){
+  .service:hover,.step:hover,.link-card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 26px 50px -18px rgba(16,28,77,.45)}
+  .chip:hover{transform:translateY(-2px) scale(1.05)}
+}
 /* respect du réglage "réduire les animations" */
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto}
@@ -508,7 +514,7 @@ footer p{font-size:14.5px}
         <a class="btn btn-orange" href="#exemple">Voir un exemple</a>
         <a class="btn btn-ghost" href="#devis">Demander mon site</a>
       </div>
-      <p class="hero-note rise rise-4">Maquette d'abord. Vous validez, ensuite on publie.</p>
+      <p class="hero-note rise rise-4"><strong>Site web : prix de lancement 50 000 FCFA</strong> — moitié avant, moitié à la livraison. Maquette d'abord, vous validez, ensuite on publie.</p>
     </div>
     <div class="phone-wrap rise rise-3">
       <div class="phone" aria-hidden="true"><div class="screen" id="heroScreen"></div></div>
@@ -570,6 +576,7 @@ footer p{font-size:14.5px}
           <li><span class="check">✓</span> Vos produits, vos prix, vos horaires</li>
           <li><span class="check">✓</span> Bouton WhatsApp pour commander</li>
           <li><span class="check">✓</span> Boutique, restaurant, salon, boulangerie, services… tous les commerces</li>
+          <li><span class="check">✓</span> <strong>Prix de lancement : 50 000 FCFA</strong>, moitié avant, moitié à la livraison</li>
         </ul>
       </article>
 
@@ -678,7 +685,7 @@ footer p{font-size:14.5px}
   <div class="wrap">
     <p class="kicker">Votre commande</p>
     <h2>Commandez votre site,<br>avec l'essentiel seulement.</h2>
-    <p class="lead">Répondez à ces quelques questions. Votre message WhatsApp se prépare tout seul, prêt à copier et à m'envoyer.</p>
+    <p class="lead">Prix de lancement du site : <strong>50 000 FCFA</strong>, moitié avant, moitié à la livraison. Répondez à ces quelques questions : votre message WhatsApp se prépare tout seul, prêt à copier et à m'envoyer.</p>
 
     <div class="devis reveal">
       <div class="order-progress" aria-hidden="true">
